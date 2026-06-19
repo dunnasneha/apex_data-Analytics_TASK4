@@ -1,0 +1,6 @@
+{
+  "name": "Data Storyteller & Statistical Validator",
+  "description": "An interactive suite to synthesize business data into compelling narratives, run statistical hypothesis tests with beautiful distribution plots, and build stakeholder presentation decks with scrolled teleprompters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
